@@ -1,0 +1,11 @@
+[mgr]
+cwd = { fg = "#FCE8C3", bold = true }
+border_style = { fg = "#504D47" }
+
+[indicator]
+current = { fg = "#FCE8C3", bg = "#1C1B19", bold = true, reversed = false }
+parent  = { fg = "#FCE8C3", bg = "#312F2C", reversed = false }
+
+[mode]
+normal_main = { fg = "#121110", bg = "#FBB829", bold = true }
+normal_alt  = { fg = "#C5B088", bg = "#262522" }
